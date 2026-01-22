@@ -1,0 +1,8 @@
+{
+  "name": "ZMW Digital Agency",
+  "description": "A high-end, professional digital agency website inspired by pmsgraphix.com, featuring a clean white, dark gray, and orange aesthetic with integrated AI design consultation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
