@@ -26,9 +26,9 @@ const AboutUsPage: React.FC = () => {
   }, []);
 
   const stats = [
-    { label: 'Years Experience', value: '10+', icon: Briefcase },
-    { label: 'Projects Completed', value: '500+', icon: CheckCircle2 },
-    { label: 'Happy Clients', value: '200+', icon: Users },
+    { label: 'Years Experience', value: '6+', icon: Briefcase },
+    { label: 'Projects Completed', value: '1200+', icon: CheckCircle2 },
+    { label: 'Happy Clients', value: '1k+', icon: Users },
     { label: 'Awards Won', value: '15+', icon: Award },
   ];
 
@@ -63,9 +63,9 @@ const AboutUsPage: React.FC = () => {
                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                      onError={(e) => { (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"; }}
                    />
-                   <div className="absolute bottom-0 left-0 bg-[#ED4F25] text-white p-8 rounded-tr-[40px]">
-                      <p className="font-black text-4xl">10+</p>
-                      <p className="text-sm font-bold uppercase tracking-widest">Years of Excellence</p>
+                   <div className="absolute bottom-0 left-0 bg-[#ED4F25] text-white p-5 md:p-8 rounded-tr-[30px] md:rounded-tr-[40px]">
+                      <p className="font-black text-2xl md:text-4xl">10+</p>
+                      <p className="text-xs md:text-sm font-bold uppercase tracking-widest">Years of Excellence</p>
                    </div>
                 </div>
              </div>
